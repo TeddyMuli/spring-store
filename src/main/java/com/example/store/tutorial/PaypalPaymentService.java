@@ -1,4 +1,4 @@
-package com.example.store;
+package com.example.store.tutorial;
 
 import org.springframework.stereotype.Component;
 
