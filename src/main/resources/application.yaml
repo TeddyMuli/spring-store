@@ -9,3 +9,7 @@ spring:
     database-platform: org.hibernate.community.dialect.SQLiteDialect
     hibernate:
       ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.community.dialect.SQLiteDialect
+        '[connection.handling_mode]': DELAYED_ACQUISITION_AND_HOLD
