@@ -1,7 +1,6 @@
 package com.example.store.models;
 
 import jakarta.persistence.*;
-import jdk.jfr.Category;
 import lombok.*;
 
 import java.math.BigDecimal;

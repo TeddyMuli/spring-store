@@ -1,7 +1,8 @@
 package com.example.store.repositories;
 
 import com.example.store.models.User;
-import org.springframework.data.repository.CrudRepository;
 
-public class UserRepository extends CrudRepository<User, Long> {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<User, Long> {
 }
