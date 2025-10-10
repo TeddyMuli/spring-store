@@ -1,0 +1,19 @@
+meta {
+  name: get users
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8080/users/?sort=namex
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sort: namex
+}
+
+settings {
+  encodeUrl: true
+}

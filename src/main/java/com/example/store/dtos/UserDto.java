@@ -13,3 +13,8 @@ public class UserDto {
     private String name;
     private String email;
 }
+
+//JsonInclude
+//JsonFormat
+//JsonIgnore
+//JsonProperty
